@@ -1,0 +1,163 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: poppins, sans-serif;
+    
+}
+
+body{
+    
+    background: linear-gradient(135deg, #74ebd5 , #ACB6E5);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100dvh;
+    overflow: hidden;
+}
+
+.container{
+    
+    background: #3d3d3d; 
+    padding: 1rem;
+    border-radius: 1rem;
+}
+.input-search{
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+}
+
+.input-search input {
+    height: 2rem;
+    border-radius: 1rem;
+    outline: none;
+    border: none;
+    padding: 0.5rem;
+    font-size: 1rem;
+   
+}
+.input-search button{
+    height: 2rem;
+    width: 2rem;
+    border-radius: 50%;
+    border: none;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+     cursor: pointer;
+}
+#btn img {
+    height: 1rem;
+    width: 1rem;
+    outline: none;
+    border: none;
+   
+}
+.weather-details{
+   margin-top: 2rem;
+   display: none;
+}
+.weather{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+     color: #fff;
+}
+.weather .temp{
+    margin-top: 1rem;
+    font-weight: 600;
+    font-size: 2rem;
+}
+.weather .city{
+    margin-top: 0.5rem;
+    font-size: 1.5rem;
+}
+.details{
+    color: #fff; 
+    display: flex;
+    justify-content: space-between;
+    margin-top: 1rem;
+    gap: 1rem;
+}
+.col{
+    display: flex;
+    
+}
+
+.col img{
+    height: 2rem;
+   
+}
+.row{
+    display: flex;
+    flex-direction: column;
+    margin-left: 0.5rem;
+}
+
+#wicon{
+   height: 4rem;
+   width: 4rem;
+}
+#btn:hover{
+    background-color: #d1f7ff;
+    transform: scale(1.05);
+    transition: 0.3s ease;
+}
+
+@media(min-width:900px){
+    body{
+        min-height: 100vh;
+    }
+
+   .container{
+    min-width: 30vw;
+    padding: 2rem;
+   } 
+   .input-search input{
+    height: 3rem;
+    width: 80%;
+    border-radius: 2rem;
+    padding: 1rem 1.5rem;
+    font-size: 1.2rem;
+    
+}
+.input-search button{
+    height: 3rem;
+     width: 3rem;
+}
+
+#btn img{
+    height: 2rem;
+    width: 2rem;
+}
+.weather-details{
+   margin-top: 4rem;
+}
+#wicon{
+   height: 6rem;
+   width: 6rem;
+}
+.col img{
+    height: 4rem;
+    width: 4rem; 
+}
+.weather .temp{
+    margin-top: 2rem;
+    font-size: 4rem;
+}
+.weather .city{
+    margin-top: 1rem;
+    font-size: 2.5rem;
+}
+.details{
+    margin-top: 2rem;
+    gap: 2rem;
+}
+.row{
+
+    font-size: 1.2rem;
+}
+
+}
+
